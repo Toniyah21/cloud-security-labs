@@ -22,3 +22,11 @@ Documented an available encrypted volume and a running instance with an attached
 Completed as part of the Fall 2026 Cloud Security course at Southern Illinois University Carbondale, using a guided academic lab environment.
 
 Source lab: *Fundamentals of Cloud Security*, First Edition, Lab 05 — Data Protection. This portfolio entry summarizes my lab work; original course instructions and raw screenshots are not reproduced.
+
+## Screenshot Evidence
+
+Volume type listing and configuration, including a private volume type. Resource IDs and local account path redacted.
+
+![volume type](volume-type.png)
+
+Screenshot cropped from my academic lab report; identifying details may be redacted.

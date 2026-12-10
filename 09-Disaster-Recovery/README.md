@@ -23,3 +23,11 @@ The documented recovery took **918 seconds (15 minutes and 18 seconds)**. The we
 Completed as part of the Fall 2026 Cloud Security course at Southern Illinois University Carbondale, using a guided academic lab environment.
 
 Source lab: *Fundamentals of Cloud Security*, First Edition, Lab 10 — OpenStack Backup and Recovery Testing. This portfolio entry summarizes my lab work; original course instructions and raw screenshots are not reproduced.
+
+## Screenshot Evidence
+
+Recovery time calculation showing 918 seconds (15 minutes and 18 seconds). Shell identifiers redacted.
+
+![recovery time](recovery-time.png)
+
+Screenshot cropped from my academic lab report; identifying details may be redacted.

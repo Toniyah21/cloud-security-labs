@@ -22,3 +22,11 @@ Observed differences in resource visibility and permissions between users. This 
 Completed as part of the Fall 2026 Cloud Security course at Southern Illinois University Carbondale, using a guided academic lab environment.
 
 Source lab: *Fundamentals of Cloud Security*, First Edition, Lab 03 — Access Control. This portfolio entry summarizes my lab work; original course instructions and raw screenshots are not reproduced.
+
+## Screenshot Evidence
+
+Role creation was denied due to insufficient permissions, demonstrating access control enforcement. Role IDs redacted.
+
+![role permission test](role-permission-test.png)
+
+Screenshot cropped from my academic lab report; identifying details may be redacted.

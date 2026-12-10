@@ -22,3 +22,11 @@ Verified connectivity between instances using ping and SSH. This lab helped me u
 Completed as part of the Fall 2026 Cloud Security course at Southern Illinois University Carbondale, using a guided academic lab environment.
 
 Source lab: *Fundamentals of Cloud Security*, First Edition, Lab 01 — Configure Networks. This portfolio entry summarizes my lab work; original course instructions and raw screenshots are not reproduced.
+
+## Screenshot Evidence
+
+Security group rules for ICMP and SSH in the controlled lab; unrestricted source ranges are not a production recommendation.
+
+![security group rules](security-group-rules.png)
+
+Screenshot cropped from my academic lab report; identifying details may be redacted.

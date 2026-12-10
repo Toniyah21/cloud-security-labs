@@ -21,3 +21,11 @@ Practiced collecting and interpreting infrastructure metrics. The original repor
 Completed as part of the Fall 2026 Cloud Security course at Southern Illinois University Carbondale, using a guided academic lab environment.
 
 Source lab: *Fundamentals of Cloud Security*, First Edition, Lab 07 — Monitoring. This portfolio entry summarizes my lab work; original course instructions and raw screenshots are not reproduced.
+
+## Screenshot Evidence
+
+VictoriaMetrics query showing changes in user-mode CPU activity.
+
+![cpu monitoring](cpu-monitoring.png)
+
+Screenshot cropped from my academic lab report; identifying details may be redacted.
